@@ -27,7 +27,7 @@ Existing Flask / drone / image workflow (app.py) ---> Dashboard and legacy APIs
 
 | Area | Technologies |
 | --- | --- |
-| Backend API | Java 25, Spring Boot 3, Maven, Jakarta Validation |
+| Backend API | Java 25, Spring Boot 3.5.16, Maven, Jakarta Validation |
 | Active telemetry | Redis 7, 10-minute TTL for high-risk zones |
 | Historical alerts | PostgreSQL 15, Spring Data JPA |
 | Edge sender | Python 3 standard library (`urllib`) |

@@ -78,7 +78,7 @@ def main():
         parser.error("--interval cannot be negative")
 
     try:
-        if args.payload:
+        if args.payload is not None:
             status, response = send_alert(args.url, load_payload(args.payload))
             print(f"HTTP {status}: {json.dumps(response)}")
             return 0
