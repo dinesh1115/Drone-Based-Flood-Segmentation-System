@@ -1,4 +1,4 @@
-# AI-Powered Drone Flood Rescue System
+# Drone-Based Flood Rescue & Telemetry Platform
 
 ## Overview
 
